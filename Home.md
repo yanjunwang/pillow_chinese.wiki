@@ -1,2 +1,8 @@
-Welcome to the pillow_chinese wiki!
-搜房网答复都是
+
+安装说明
+
+手册
+
+参考例子
+
+如何引入模块使用
