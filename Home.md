@@ -1,5 +1,5 @@
 
-安装说明
+[安装说明pillow](www.baidu.com)
 
 手册
 
